@@ -1,4 +1,4 @@
-# Strm Assistant Lite 兼容构建
+# Strm Assistant 新版本兼容构建
 
 这是基于原项目 [sjtuross/StrmAssistant](https://github.com/sjtuross/StrmAssistant) 的个人兼容构建。
 
